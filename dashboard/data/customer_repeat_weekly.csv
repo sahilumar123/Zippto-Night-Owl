@@ -1,0 +1,1297 @@
+city,week_start,hour_band,experiment_group,customers,repeat_customers
+Bangalore,2026-08-03,Afternoon,control,106,2
+Bangalore,2026-08-03,Afternoon,free_delivery,112,2
+Bangalore,2026-08-03,Evening,control,95,1
+Bangalore,2026-08-03,Evening,free_delivery,89,1
+Bangalore,2026-08-03,Late Night,control,35,0
+Bangalore,2026-08-03,Late Night,free_delivery,34,0
+Bangalore,2026-08-03,Morning,control,66,0
+Bangalore,2026-08-03,Morning,free_delivery,67,0
+Bangalore,2026-08-10,Afternoon,control,120,2
+Bangalore,2026-08-10,Afternoon,free_delivery,124,4
+Bangalore,2026-08-10,Evening,control,94,0
+Bangalore,2026-08-10,Evening,free_delivery,113,1
+Bangalore,2026-08-10,Late Night,control,25,0
+Bangalore,2026-08-10,Late Night,free_delivery,45,0
+Bangalore,2026-08-10,Morning,control,59,0
+Bangalore,2026-08-10,Morning,free_delivery,69,0
+Bangalore,2026-08-17,Afternoon,control,112,0
+Bangalore,2026-08-17,Afternoon,free_delivery,108,1
+Bangalore,2026-08-17,Evening,control,91,0
+Bangalore,2026-08-17,Evening,free_delivery,114,0
+Bangalore,2026-08-17,Late Night,control,28,0
+Bangalore,2026-08-17,Late Night,free_delivery,29,0
+Bangalore,2026-08-17,Morning,control,78,1
+Bangalore,2026-08-17,Morning,free_delivery,59,0
+Bangalore,2026-08-24,Afternoon,control,98,0
+Bangalore,2026-08-24,Afternoon,free_delivery,108,3
+Bangalore,2026-08-24,Evening,control,114,0
+Bangalore,2026-08-24,Evening,free_delivery,107,1
+Bangalore,2026-08-24,Late Night,control,37,0
+Bangalore,2026-08-24,Late Night,free_delivery,29,0
+Bangalore,2026-08-24,Morning,control,56,0
+Bangalore,2026-08-24,Morning,free_delivery,71,2
+Bangalore,2026-08-31,Afternoon,control,79,0
+Bangalore,2026-08-31,Afternoon,free_delivery,95,3
+Bangalore,2026-08-31,Evening,control,102,2
+Bangalore,2026-08-31,Evening,free_delivery,123,0
+Bangalore,2026-08-31,Late Night,control,30,0
+Bangalore,2026-08-31,Late Night,free_delivery,37,1
+Bangalore,2026-08-31,Morning,control,55,0
+Bangalore,2026-08-31,Morning,free_delivery,60,0
+Bangalore,2026-09-07,Afternoon,control,102,2
+Bangalore,2026-09-07,Afternoon,free_delivery,115,0
+Bangalore,2026-09-07,Evening,control,95,0
+Bangalore,2026-09-07,Evening,free_delivery,90,1
+Bangalore,2026-09-07,Late Night,control,29,0
+Bangalore,2026-09-07,Late Night,free_delivery,42,0
+Bangalore,2026-09-07,Morning,control,61,0
+Bangalore,2026-09-07,Morning,free_delivery,78,2
+Bangalore,2026-09-14,Afternoon,control,110,0
+Bangalore,2026-09-14,Afternoon,free_delivery,104,2
+Bangalore,2026-09-14,Evening,control,102,2
+Bangalore,2026-09-14,Evening,free_delivery,99,0
+Bangalore,2026-09-14,Late Night,control,26,0
+Bangalore,2026-09-14,Late Night,free_delivery,33,0
+Bangalore,2026-09-14,Morning,control,62,0
+Bangalore,2026-09-14,Morning,free_delivery,72,0
+Bangalore,2026-09-21,Afternoon,control,90,0
+Bangalore,2026-09-21,Afternoon,free_delivery,95,0
+Bangalore,2026-09-21,Evening,control,92,0
+Bangalore,2026-09-21,Evening,free_delivery,108,2
+Bangalore,2026-09-21,Late Night,control,38,1
+Bangalore,2026-09-21,Late Night,free_delivery,33,0
+Bangalore,2026-09-21,Morning,control,56,0
+Bangalore,2026-09-21,Morning,free_delivery,69,0
+Bangalore,2026-09-28,Afternoon,control,104,2
+Bangalore,2026-09-28,Afternoon,free_delivery,109,3
+Bangalore,2026-09-28,Evening,control,104,2
+Bangalore,2026-09-28,Evening,free_delivery,112,3
+Bangalore,2026-09-28,Late Night,control,25,0
+Bangalore,2026-09-28,Late Night,free_delivery,28,0
+Bangalore,2026-09-28,Morning,control,51,0
+Bangalore,2026-09-28,Morning,free_delivery,61,0
+Bangalore,2026-09-28,Night,control,51,1
+Bangalore,2026-09-28,Night,free_delivery,80,1
+Bangalore,2026-10-05,Afternoon,control,105,1
+Bangalore,2026-10-05,Afternoon,free_delivery,117,1
+Bangalore,2026-10-05,Evening,control,121,1
+Bangalore,2026-10-05,Evening,free_delivery,113,3
+Bangalore,2026-10-05,Late Night,control,35,0
+Bangalore,2026-10-05,Late Night,free_delivery,25,0
+Bangalore,2026-10-05,Morning,control,66,0
+Bangalore,2026-10-05,Morning,free_delivery,68,0
+Bangalore,2026-10-05,Night,control,48,0
+Bangalore,2026-10-05,Night,free_delivery,67,0
+Bangalore,2026-10-12,Afternoon,control,103,1
+Bangalore,2026-10-12,Afternoon,free_delivery,96,2
+Bangalore,2026-10-12,Evening,control,90,0
+Bangalore,2026-10-12,Evening,free_delivery,98,3
+Bangalore,2026-10-12,Late Night,control,36,0
+Bangalore,2026-10-12,Late Night,free_delivery,33,0
+Bangalore,2026-10-12,Morning,control,52,1
+Bangalore,2026-10-12,Morning,free_delivery,69,0
+Bangalore,2026-10-12,Night,control,68,2
+Bangalore,2026-10-12,Night,free_delivery,70,0
+Bangalore,2026-10-19,Afternoon,control,79,1
+Bangalore,2026-10-19,Afternoon,free_delivery,96,2
+Bangalore,2026-10-19,Evening,control,103,2
+Bangalore,2026-10-19,Evening,free_delivery,107,1
+Bangalore,2026-10-19,Late Night,control,25,0
+Bangalore,2026-10-19,Late Night,free_delivery,39,0
+Bangalore,2026-10-19,Morning,control,61,0
+Bangalore,2026-10-19,Morning,free_delivery,62,2
+Bangalore,2026-10-19,Night,control,57,1
+Bangalore,2026-10-19,Night,free_delivery,66,2
+Bangalore,2026-10-26,Afternoon,control,94,0
+Bangalore,2026-10-26,Afternoon,free_delivery,103,0
+Bangalore,2026-10-26,Evening,control,94,2
+Bangalore,2026-10-26,Evening,free_delivery,102,2
+Bangalore,2026-10-26,Late Night,control,21,0
+Bangalore,2026-10-26,Late Night,free_delivery,33,0
+Bangalore,2026-10-26,Morning,control,66,0
+Bangalore,2026-10-26,Morning,free_delivery,76,1
+Bangalore,2026-10-26,Night,control,53,2
+Bangalore,2026-10-26,Night,free_delivery,67,0
+Bangalore,2026-11-02,Afternoon,control,112,1
+Bangalore,2026-11-02,Afternoon,free_delivery,100,2
+Bangalore,2026-11-02,Evening,control,97,0
+Bangalore,2026-11-02,Evening,free_delivery,106,1
+Bangalore,2026-11-02,Late Night,control,29,0
+Bangalore,2026-11-02,Late Night,free_delivery,24,1
+Bangalore,2026-11-02,Morning,control,60,0
+Bangalore,2026-11-02,Morning,free_delivery,67,1
+Bangalore,2026-11-02,Night,control,58,1
+Bangalore,2026-11-02,Night,free_delivery,76,3
+Bangalore,2026-11-09,Afternoon,control,96,3
+Bangalore,2026-11-09,Afternoon,free_delivery,106,1
+Bangalore,2026-11-09,Evening,control,132,4
+Bangalore,2026-11-09,Evening,free_delivery,114,1
+Bangalore,2026-11-09,Late Night,control,18,0
+Bangalore,2026-11-09,Late Night,free_delivery,37,0
+Bangalore,2026-11-09,Morning,control,58,1
+Bangalore,2026-11-09,Morning,free_delivery,71,1
+Bangalore,2026-11-09,Night,control,57,0
+Bangalore,2026-11-09,Night,free_delivery,63,0
+Bangalore,2026-11-16,Afternoon,control,94,1
+Bangalore,2026-11-16,Afternoon,free_delivery,92,3
+Bangalore,2026-11-16,Evening,control,101,3
+Bangalore,2026-11-16,Evening,free_delivery,96,1
+Bangalore,2026-11-16,Late Night,control,26,0
+Bangalore,2026-11-16,Late Night,free_delivery,28,0
+Bangalore,2026-11-16,Morning,control,64,0
+Bangalore,2026-11-16,Morning,free_delivery,75,0
+Bangalore,2026-11-16,Night,control,71,3
+Bangalore,2026-11-16,Night,free_delivery,56,1
+Bengaluru,2026-08-03,Afternoon,control,766,72
+Bengaluru,2026-08-03,Afternoon,free_delivery,788,76
+Bengaluru,2026-08-03,Evening,control,729,70
+Bengaluru,2026-08-03,Evening,free_delivery,769,63
+Bengaluru,2026-08-03,Late Night,control,236,5
+Bengaluru,2026-08-03,Late Night,free_delivery,234,5
+Bengaluru,2026-08-03,Morning,control,481,25
+Bengaluru,2026-08-03,Morning,free_delivery,496,30
+Bengaluru,2026-08-10,Afternoon,control,774,70
+Bengaluru,2026-08-10,Afternoon,free_delivery,738,62
+Bengaluru,2026-08-10,Evening,control,739,62
+Bengaluru,2026-08-10,Evening,free_delivery,762,71
+Bengaluru,2026-08-10,Late Night,control,216,2
+Bengaluru,2026-08-10,Late Night,free_delivery,254,5
+Bengaluru,2026-08-10,Morning,control,472,16
+Bengaluru,2026-08-10,Morning,free_delivery,467,27
+Bengaluru,2026-08-17,Afternoon,control,725,59
+Bengaluru,2026-08-17,Afternoon,free_delivery,782,63
+Bengaluru,2026-08-17,Evening,control,770,67
+Bengaluru,2026-08-17,Evening,free_delivery,755,69
+Bengaluru,2026-08-17,Late Night,control,245,5
+Bengaluru,2026-08-17,Late Night,free_delivery,233,8
+Bengaluru,2026-08-17,Morning,control,493,25
+Bengaluru,2026-08-17,Morning,free_delivery,493,23
+Bengaluru,2026-08-24,Afternoon,control,744,66
+Bengaluru,2026-08-24,Afternoon,free_delivery,755,68
+Bengaluru,2026-08-24,Evening,control,780,59
+Bengaluru,2026-08-24,Evening,free_delivery,818,84
+Bengaluru,2026-08-24,Late Night,control,234,4
+Bengaluru,2026-08-24,Late Night,free_delivery,230,2
+Bengaluru,2026-08-24,Morning,control,505,19
+Bengaluru,2026-08-24,Morning,free_delivery,497,31
+Bengaluru,2026-08-31,Afternoon,control,711,55
+Bengaluru,2026-08-31,Afternoon,free_delivery,797,62
+Bengaluru,2026-08-31,Evening,control,752,71
+Bengaluru,2026-08-31,Evening,free_delivery,782,55
+Bengaluru,2026-08-31,Late Night,control,247,8
+Bengaluru,2026-08-31,Late Night,free_delivery,228,5
+Bengaluru,2026-08-31,Morning,control,454,29
+Bengaluru,2026-08-31,Morning,free_delivery,512,27
+Bengaluru,2026-09-07,Afternoon,control,738,71
+Bengaluru,2026-09-07,Afternoon,free_delivery,784,61
+Bengaluru,2026-09-07,Evening,control,728,58
+Bengaluru,2026-09-07,Evening,free_delivery,731,65
+Bengaluru,2026-09-07,Late Night,control,223,2
+Bengaluru,2026-09-07,Late Night,free_delivery,231,2
+Bengaluru,2026-09-07,Morning,control,480,28
+Bengaluru,2026-09-07,Morning,free_delivery,457,25
+Bengaluru,2026-09-14,Afternoon,control,755,60
+Bengaluru,2026-09-14,Afternoon,free_delivery,747,55
+Bengaluru,2026-09-14,Evening,control,741,56
+Bengaluru,2026-09-14,Evening,free_delivery,763,60
+Bengaluru,2026-09-14,Late Night,control,213,3
+Bengaluru,2026-09-14,Late Night,free_delivery,236,4
+Bengaluru,2026-09-14,Morning,control,453,16
+Bengaluru,2026-09-14,Morning,free_delivery,496,24
+Bengaluru,2026-09-21,Afternoon,control,785,60
+Bengaluru,2026-09-21,Afternoon,free_delivery,750,66
+Bengaluru,2026-09-21,Evening,control,785,70
+Bengaluru,2026-09-21,Evening,free_delivery,839,57
+Bengaluru,2026-09-21,Late Night,control,258,10
+Bengaluru,2026-09-21,Late Night,free_delivery,241,6
+Bengaluru,2026-09-21,Morning,control,528,27
+Bengaluru,2026-09-21,Morning,free_delivery,490,28
+Bengaluru,2026-09-28,Afternoon,control,715,57
+Bengaluru,2026-09-28,Afternoon,free_delivery,790,67
+Bengaluru,2026-09-28,Evening,control,774,75
+Bengaluru,2026-09-28,Evening,free_delivery,753,53
+Bengaluru,2026-09-28,Late Night,control,274,11
+Bengaluru,2026-09-28,Late Night,free_delivery,255,8
+Bengaluru,2026-09-28,Morning,control,472,21
+Bengaluru,2026-09-28,Morning,free_delivery,485,23
+Bengaluru,2026-09-28,Night,control,427,65
+Bengaluru,2026-09-28,Night,free_delivery,503,95
+Bengaluru,2026-10-05,Afternoon,control,737,47
+Bengaluru,2026-10-05,Afternoon,free_delivery,734,67
+Bengaluru,2026-10-05,Evening,control,743,57
+Bengaluru,2026-10-05,Evening,free_delivery,822,66
+Bengaluru,2026-10-05,Late Night,control,237,10
+Bengaluru,2026-10-05,Late Night,free_delivery,244,2
+Bengaluru,2026-10-05,Morning,control,483,20
+Bengaluru,2026-10-05,Morning,free_delivery,497,25
+Bengaluru,2026-10-05,Night,control,423,54
+Bengaluru,2026-10-05,Night,free_delivery,496,83
+Bengaluru,2026-10-12,Afternoon,control,768,57
+Bengaluru,2026-10-12,Afternoon,free_delivery,723,56
+Bengaluru,2026-10-12,Evening,control,758,59
+Bengaluru,2026-10-12,Evening,free_delivery,803,68
+Bengaluru,2026-10-12,Late Night,control,232,2
+Bengaluru,2026-10-12,Late Night,free_delivery,262,6
+Bengaluru,2026-10-12,Morning,control,476,28
+Bengaluru,2026-10-12,Morning,free_delivery,514,18
+Bengaluru,2026-10-12,Night,control,414,61
+Bengaluru,2026-10-12,Night,free_delivery,470,76
+Bengaluru,2026-10-19,Afternoon,control,739,57
+Bengaluru,2026-10-19,Afternoon,free_delivery,798,70
+Bengaluru,2026-10-19,Evening,control,822,72
+Bengaluru,2026-10-19,Evening,free_delivery,819,69
+Bengaluru,2026-10-19,Late Night,control,223,4
+Bengaluru,2026-10-19,Late Night,free_delivery,247,4
+Bengaluru,2026-10-19,Morning,control,467,24
+Bengaluru,2026-10-19,Morning,free_delivery,470,32
+Bengaluru,2026-10-19,Night,control,397,52
+Bengaluru,2026-10-19,Night,free_delivery,446,72
+Bengaluru,2026-10-26,Afternoon,control,756,68
+Bengaluru,2026-10-26,Afternoon,free_delivery,777,60
+Bengaluru,2026-10-26,Evening,control,739,64
+Bengaluru,2026-10-26,Evening,free_delivery,795,56
+Bengaluru,2026-10-26,Late Night,control,233,9
+Bengaluru,2026-10-26,Late Night,free_delivery,262,7
+Bengaluru,2026-10-26,Morning,control,456,27
+Bengaluru,2026-10-26,Morning,free_delivery,510,24
+Bengaluru,2026-10-26,Night,control,418,59
+Bengaluru,2026-10-26,Night,free_delivery,433,49
+Bengaluru,2026-11-02,Afternoon,control,770,67
+Bengaluru,2026-11-02,Afternoon,free_delivery,773,72
+Bengaluru,2026-11-02,Evening,control,753,51
+Bengaluru,2026-11-02,Evening,free_delivery,809,54
+Bengaluru,2026-11-02,Late Night,control,240,5
+Bengaluru,2026-11-02,Late Night,free_delivery,248,6
+Bengaluru,2026-11-02,Morning,control,476,30
+Bengaluru,2026-11-02,Morning,free_delivery,516,22
+Bengaluru,2026-11-02,Night,control,395,56
+Bengaluru,2026-11-02,Night,free_delivery,429,72
+Bengaluru,2026-11-09,Afternoon,control,739,63
+Bengaluru,2026-11-09,Afternoon,free_delivery,804,85
+Bengaluru,2026-11-09,Evening,control,728,58
+Bengaluru,2026-11-09,Evening,free_delivery,786,67
+Bengaluru,2026-11-09,Late Night,control,209,2
+Bengaluru,2026-11-09,Late Night,free_delivery,235,4
+Bengaluru,2026-11-09,Morning,control,454,22
+Bengaluru,2026-11-09,Morning,free_delivery,530,23
+Bengaluru,2026-11-09,Night,control,390,60
+Bengaluru,2026-11-09,Night,free_delivery,413,70
+Bengaluru,2026-11-16,Afternoon,control,747,64
+Bengaluru,2026-11-16,Afternoon,free_delivery,803,64
+Bengaluru,2026-11-16,Evening,control,722,56
+Bengaluru,2026-11-16,Evening,free_delivery,777,62
+Bengaluru,2026-11-16,Late Night,control,232,7
+Bengaluru,2026-11-16,Late Night,free_delivery,263,9
+Bengaluru,2026-11-16,Morning,control,513,25
+Bengaluru,2026-11-16,Morning,free_delivery,474,19
+Bengaluru,2026-11-16,Night,control,427,58
+Bengaluru,2026-11-16,Night,free_delivery,410,63
+Blr,2026-08-03,Afternoon,control,112,4
+Blr,2026-08-03,Afternoon,free_delivery,100,1
+Blr,2026-08-03,Evening,control,93,0
+Blr,2026-08-03,Evening,free_delivery,107,1
+Blr,2026-08-03,Late Night,control,38,0
+Blr,2026-08-03,Late Night,free_delivery,32,0
+Blr,2026-08-03,Morning,control,63,0
+Blr,2026-08-03,Morning,free_delivery,53,0
+Blr,2026-08-10,Afternoon,control,104,1
+Blr,2026-08-10,Afternoon,free_delivery,101,1
+Blr,2026-08-10,Evening,control,101,0
+Blr,2026-08-10,Evening,free_delivery,114,2
+Blr,2026-08-10,Late Night,control,30,2
+Blr,2026-08-10,Late Night,free_delivery,34,0
+Blr,2026-08-10,Morning,control,60,0
+Blr,2026-08-10,Morning,free_delivery,53,0
+Blr,2026-08-17,Afternoon,control,96,1
+Blr,2026-08-17,Afternoon,free_delivery,116,3
+Blr,2026-08-17,Evening,control,102,1
+Blr,2026-08-17,Evening,free_delivery,112,0
+Blr,2026-08-17,Late Night,control,31,0
+Blr,2026-08-17,Late Night,free_delivery,32,0
+Blr,2026-08-17,Morning,control,66,0
+Blr,2026-08-17,Morning,free_delivery,52,0
+Blr,2026-08-24,Afternoon,control,105,1
+Blr,2026-08-24,Afternoon,free_delivery,111,1
+Blr,2026-08-24,Evening,control,124,1
+Blr,2026-08-24,Evening,free_delivery,91,1
+Blr,2026-08-24,Late Night,control,28,0
+Blr,2026-08-24,Late Night,free_delivery,23,0
+Blr,2026-08-24,Morning,control,53,0
+Blr,2026-08-24,Morning,free_delivery,67,0
+Blr,2026-08-31,Afternoon,control,112,0
+Blr,2026-08-31,Afternoon,free_delivery,97,0
+Blr,2026-08-31,Evening,control,113,1
+Blr,2026-08-31,Evening,free_delivery,100,3
+Blr,2026-08-31,Late Night,control,32,1
+Blr,2026-08-31,Late Night,free_delivery,33,0
+Blr,2026-08-31,Morning,control,64,0
+Blr,2026-08-31,Morning,free_delivery,60,1
+Blr,2026-09-07,Afternoon,control,98,2
+Blr,2026-09-07,Afternoon,free_delivery,115,4
+Blr,2026-09-07,Evening,control,103,0
+Blr,2026-09-07,Evening,free_delivery,101,1
+Blr,2026-09-07,Late Night,control,32,0
+Blr,2026-09-07,Late Night,free_delivery,38,0
+Blr,2026-09-07,Morning,control,63,0
+Blr,2026-09-07,Morning,free_delivery,43,1
+Blr,2026-09-14,Afternoon,control,99,2
+Blr,2026-09-14,Afternoon,free_delivery,98,1
+Blr,2026-09-14,Evening,control,79,1
+Blr,2026-09-14,Evening,free_delivery,102,0
+Blr,2026-09-14,Late Night,control,34,0
+Blr,2026-09-14,Late Night,free_delivery,27,0
+Blr,2026-09-14,Morning,control,53,1
+Blr,2026-09-14,Morning,free_delivery,70,1
+Blr,2026-09-21,Afternoon,control,120,1
+Blr,2026-09-21,Afternoon,free_delivery,100,1
+Blr,2026-09-21,Evening,control,112,2
+Blr,2026-09-21,Evening,free_delivery,105,0
+Blr,2026-09-21,Late Night,control,40,0
+Blr,2026-09-21,Late Night,free_delivery,18,0
+Blr,2026-09-21,Morning,control,70,1
+Blr,2026-09-21,Morning,free_delivery,63,1
+Blr,2026-09-28,Afternoon,control,106,1
+Blr,2026-09-28,Afternoon,free_delivery,111,2
+Blr,2026-09-28,Evening,control,88,2
+Blr,2026-09-28,Evening,free_delivery,130,2
+Blr,2026-09-28,Late Night,control,30,0
+Blr,2026-09-28,Late Night,free_delivery,38,0
+Blr,2026-09-28,Morning,control,67,0
+Blr,2026-09-28,Morning,free_delivery,59,0
+Blr,2026-09-28,Night,control,60,1
+Blr,2026-09-28,Night,free_delivery,84,2
+Blr,2026-10-05,Afternoon,control,124,0
+Blr,2026-10-05,Afternoon,free_delivery,100,2
+Blr,2026-10-05,Evening,control,106,3
+Blr,2026-10-05,Evening,free_delivery,106,1
+Blr,2026-10-05,Late Night,control,25,0
+Blr,2026-10-05,Late Night,free_delivery,25,0
+Blr,2026-10-05,Morning,control,49,1
+Blr,2026-10-05,Morning,free_delivery,81,1
+Blr,2026-10-05,Night,control,51,0
+Blr,2026-10-05,Night,free_delivery,58,1
+Blr,2026-10-12,Afternoon,control,115,0
+Blr,2026-10-12,Afternoon,free_delivery,96,2
+Blr,2026-10-12,Evening,control,107,0
+Blr,2026-10-12,Evening,free_delivery,92,0
+Blr,2026-10-12,Late Night,control,30,0
+Blr,2026-10-12,Late Night,free_delivery,41,0
+Blr,2026-10-12,Morning,control,56,0
+Blr,2026-10-12,Morning,free_delivery,63,0
+Blr,2026-10-12,Night,control,63,0
+Blr,2026-10-12,Night,free_delivery,78,0
+Blr,2026-10-19,Afternoon,control,113,1
+Blr,2026-10-19,Afternoon,free_delivery,107,0
+Blr,2026-10-19,Evening,control,100,2
+Blr,2026-10-19,Evening,free_delivery,116,2
+Blr,2026-10-19,Late Night,control,40,0
+Blr,2026-10-19,Late Night,free_delivery,30,0
+Blr,2026-10-19,Morning,control,55,0
+Blr,2026-10-19,Morning,free_delivery,76,0
+Blr,2026-10-19,Night,control,41,0
+Blr,2026-10-19,Night,free_delivery,76,2
+Blr,2026-10-26,Afternoon,control,89,0
+Blr,2026-10-26,Afternoon,free_delivery,91,1
+Blr,2026-10-26,Evening,control,86,1
+Blr,2026-10-26,Evening,free_delivery,111,0
+Blr,2026-10-26,Late Night,control,32,0
+Blr,2026-10-26,Late Night,free_delivery,35,1
+Blr,2026-10-26,Morning,control,56,0
+Blr,2026-10-26,Morning,free_delivery,73,1
+Blr,2026-10-26,Night,control,65,2
+Blr,2026-10-26,Night,free_delivery,72,4
+Blr,2026-11-02,Afternoon,control,128,0
+Blr,2026-11-02,Afternoon,free_delivery,94,1
+Blr,2026-11-02,Evening,control,90,3
+Blr,2026-11-02,Evening,free_delivery,98,1
+Blr,2026-11-02,Late Night,control,29,0
+Blr,2026-11-02,Late Night,free_delivery,31,0
+Blr,2026-11-02,Morning,control,65,0
+Blr,2026-11-02,Morning,free_delivery,66,0
+Blr,2026-11-02,Night,control,53,0
+Blr,2026-11-02,Night,free_delivery,55,2
+Blr,2026-11-09,Afternoon,control,116,2
+Blr,2026-11-09,Afternoon,free_delivery,101,1
+Blr,2026-11-09,Evening,control,119,1
+Blr,2026-11-09,Evening,free_delivery,100,0
+Blr,2026-11-09,Late Night,control,35,0
+Blr,2026-11-09,Late Night,free_delivery,23,0
+Blr,2026-11-09,Morning,control,56,0
+Blr,2026-11-09,Morning,free_delivery,89,1
+Blr,2026-11-09,Night,control,51,0
+Blr,2026-11-09,Night,free_delivery,54,1
+Blr,2026-11-16,Afternoon,control,93,0
+Blr,2026-11-16,Afternoon,free_delivery,102,0
+Blr,2026-11-16,Evening,control,90,1
+Blr,2026-11-16,Evening,free_delivery,103,2
+Blr,2026-11-16,Late Night,control,31,0
+Blr,2026-11-16,Late Night,free_delivery,26,0
+Blr,2026-11-16,Morning,control,58,0
+Blr,2026-11-16,Morning,free_delivery,57,1
+Blr,2026-11-16,Night,control,64,2
+Blr,2026-11-16,Night,free_delivery,49,1
+Bombay,2026-08-03,Afternoon,control,125,0
+Bombay,2026-08-03,Afternoon,free_delivery,142,1
+Bombay,2026-08-03,Evening,control,135,6
+Bombay,2026-08-03,Evening,free_delivery,144,2
+Bombay,2026-08-03,Late Night,control,43,1
+Bombay,2026-08-03,Late Night,free_delivery,37,0
+Bombay,2026-08-03,Morning,control,95,1
+Bombay,2026-08-03,Morning,free_delivery,94,0
+Bombay,2026-08-10,Afternoon,control,127,4
+Bombay,2026-08-10,Afternoon,free_delivery,137,1
+Bombay,2026-08-10,Evening,control,138,5
+Bombay,2026-08-10,Evening,free_delivery,142,2
+Bombay,2026-08-10,Late Night,control,42,0
+Bombay,2026-08-10,Late Night,free_delivery,54,1
+Bombay,2026-08-10,Morning,control,84,0
+Bombay,2026-08-10,Morning,free_delivery,71,0
+Bombay,2026-08-17,Afternoon,control,121,3
+Bombay,2026-08-17,Afternoon,free_delivery,145,1
+Bombay,2026-08-17,Evening,control,139,1
+Bombay,2026-08-17,Evening,free_delivery,122,0
+Bombay,2026-08-17,Late Night,control,44,1
+Bombay,2026-08-17,Late Night,free_delivery,35,0
+Bombay,2026-08-17,Morning,control,95,1
+Bombay,2026-08-17,Morning,free_delivery,77,0
+Bombay,2026-08-24,Afternoon,control,128,0
+Bombay,2026-08-24,Afternoon,free_delivery,148,1
+Bombay,2026-08-24,Evening,control,138,5
+Bombay,2026-08-24,Evening,free_delivery,140,1
+Bombay,2026-08-24,Late Night,control,41,0
+Bombay,2026-08-24,Late Night,free_delivery,45,0
+Bombay,2026-08-24,Morning,control,84,0
+Bombay,2026-08-24,Morning,free_delivery,82,1
+Bombay,2026-08-31,Afternoon,control,141,4
+Bombay,2026-08-31,Afternoon,free_delivery,157,4
+Bombay,2026-08-31,Evening,control,145,4
+Bombay,2026-08-31,Evening,free_delivery,130,4
+Bombay,2026-08-31,Late Night,control,44,1
+Bombay,2026-08-31,Late Night,free_delivery,33,0
+Bombay,2026-08-31,Morning,control,76,0
+Bombay,2026-08-31,Morning,free_delivery,76,2
+Bombay,2026-09-07,Afternoon,control,143,2
+Bombay,2026-09-07,Afternoon,free_delivery,157,5
+Bombay,2026-09-07,Evening,control,133,1
+Bombay,2026-09-07,Evening,free_delivery,132,4
+Bombay,2026-09-07,Late Night,control,47,0
+Bombay,2026-09-07,Late Night,free_delivery,44,1
+Bombay,2026-09-07,Morning,control,81,0
+Bombay,2026-09-07,Morning,free_delivery,94,0
+Bombay,2026-09-14,Afternoon,control,121,5
+Bombay,2026-09-14,Afternoon,free_delivery,160,2
+Bombay,2026-09-14,Evening,control,117,0
+Bombay,2026-09-14,Evening,free_delivery,145,2
+Bombay,2026-09-14,Late Night,control,36,0
+Bombay,2026-09-14,Late Night,free_delivery,49,0
+Bombay,2026-09-14,Morning,control,74,1
+Bombay,2026-09-14,Morning,free_delivery,98,1
+Bombay,2026-09-21,Afternoon,control,136,2
+Bombay,2026-09-21,Afternoon,free_delivery,119,1
+Bombay,2026-09-21,Evening,control,132,1
+Bombay,2026-09-21,Evening,free_delivery,126,1
+Bombay,2026-09-21,Late Night,control,57,0
+Bombay,2026-09-21,Late Night,free_delivery,34,0
+Bombay,2026-09-21,Morning,control,86,1
+Bombay,2026-09-21,Morning,free_delivery,89,0
+Bombay,2026-09-28,Afternoon,control,140,1
+Bombay,2026-09-28,Afternoon,free_delivery,136,0
+Bombay,2026-09-28,Evening,control,140,1
+Bombay,2026-09-28,Evening,free_delivery,138,4
+Bombay,2026-09-28,Late Night,control,41,1
+Bombay,2026-09-28,Late Night,free_delivery,46,0
+Bombay,2026-09-28,Morning,control,84,1
+Bombay,2026-09-28,Morning,free_delivery,84,3
+Bombay,2026-09-28,Night,control,53,1
+Bombay,2026-09-28,Night,free_delivery,122,1
+Bombay,2026-10-05,Afternoon,control,144,0
+Bombay,2026-10-05,Afternoon,free_delivery,146,2
+Bombay,2026-10-05,Evening,control,145,1
+Bombay,2026-10-05,Evening,free_delivery,161,1
+Bombay,2026-10-05,Late Night,control,32,0
+Bombay,2026-10-05,Late Night,free_delivery,49,0
+Bombay,2026-10-05,Morning,control,96,0
+Bombay,2026-10-05,Morning,free_delivery,73,1
+Bombay,2026-10-05,Night,control,82,2
+Bombay,2026-10-05,Night,free_delivery,101,1
+Bombay,2026-10-12,Afternoon,control,128,3
+Bombay,2026-10-12,Afternoon,free_delivery,147,2
+Bombay,2026-10-12,Evening,control,155,2
+Bombay,2026-10-12,Evening,free_delivery,140,4
+Bombay,2026-10-12,Late Night,control,39,0
+Bombay,2026-10-12,Late Night,free_delivery,44,0
+Bombay,2026-10-12,Morning,control,84,0
+Bombay,2026-10-12,Morning,free_delivery,77,0
+Bombay,2026-10-12,Night,control,75,1
+Bombay,2026-10-12,Night,free_delivery,95,4
+Bombay,2026-10-19,Afternoon,control,159,4
+Bombay,2026-10-19,Afternoon,free_delivery,145,5
+Bombay,2026-10-19,Evening,control,126,3
+Bombay,2026-10-19,Evening,free_delivery,133,3
+Bombay,2026-10-19,Late Night,control,45,1
+Bombay,2026-10-19,Late Night,free_delivery,37,1
+Bombay,2026-10-19,Morning,control,111,1
+Bombay,2026-10-19,Morning,free_delivery,102,0
+Bombay,2026-10-19,Night,control,79,2
+Bombay,2026-10-19,Night,free_delivery,69,0
+Bombay,2026-10-26,Afternoon,control,128,3
+Bombay,2026-10-26,Afternoon,free_delivery,143,4
+Bombay,2026-10-26,Evening,control,122,0
+Bombay,2026-10-26,Evening,free_delivery,159,1
+Bombay,2026-10-26,Late Night,control,41,0
+Bombay,2026-10-26,Late Night,free_delivery,46,1
+Bombay,2026-10-26,Morning,control,93,1
+Bombay,2026-10-26,Morning,free_delivery,82,2
+Bombay,2026-10-26,Night,control,56,5
+Bombay,2026-10-26,Night,free_delivery,97,6
+Bombay,2026-11-02,Afternoon,control,145,1
+Bombay,2026-11-02,Afternoon,free_delivery,145,0
+Bombay,2026-11-02,Evening,control,137,4
+Bombay,2026-11-02,Evening,free_delivery,157,2
+Bombay,2026-11-02,Late Night,control,41,0
+Bombay,2026-11-02,Late Night,free_delivery,44,0
+Bombay,2026-11-02,Morning,control,85,0
+Bombay,2026-11-02,Morning,free_delivery,82,2
+Bombay,2026-11-02,Night,control,77,1
+Bombay,2026-11-02,Night,free_delivery,97,3
+Bombay,2026-11-09,Afternoon,control,145,3
+Bombay,2026-11-09,Afternoon,free_delivery,141,3
+Bombay,2026-11-09,Evening,control,141,1
+Bombay,2026-11-09,Evening,free_delivery,166,6
+Bombay,2026-11-09,Late Night,control,45,1
+Bombay,2026-11-09,Late Night,free_delivery,53,1
+Bombay,2026-11-09,Morning,control,95,0
+Bombay,2026-11-09,Morning,free_delivery,89,0
+Bombay,2026-11-09,Night,control,84,4
+Bombay,2026-11-09,Night,free_delivery,65,5
+Bombay,2026-11-16,Afternoon,control,132,3
+Bombay,2026-11-16,Afternoon,free_delivery,128,6
+Bombay,2026-11-16,Evening,control,132,2
+Bombay,2026-11-16,Evening,free_delivery,133,1
+Bombay,2026-11-16,Late Night,control,48,0
+Bombay,2026-11-16,Late Night,free_delivery,47,0
+Bombay,2026-11-16,Morning,control,80,1
+Bombay,2026-11-16,Morning,free_delivery,79,0
+Bombay,2026-11-16,Night,control,87,6
+Bombay,2026-11-16,Night,free_delivery,85,2
+Gurgaon,2026-08-03,Afternoon,control,89,2
+Gurgaon,2026-08-03,Afternoon,free_delivery,84,0
+Gurgaon,2026-08-03,Evening,control,83,3
+Gurgaon,2026-08-03,Evening,free_delivery,82,1
+Gurgaon,2026-08-03,Late Night,control,21,1
+Gurgaon,2026-08-03,Late Night,free_delivery,22,0
+Gurgaon,2026-08-03,Morning,control,62,0
+Gurgaon,2026-08-03,Morning,free_delivery,39,1
+Gurgaon,2026-08-10,Afternoon,control,90,0
+Gurgaon,2026-08-10,Afternoon,free_delivery,85,1
+Gurgaon,2026-08-10,Evening,control,85,2
+Gurgaon,2026-08-10,Evening,free_delivery,84,1
+Gurgaon,2026-08-10,Late Night,control,28,0
+Gurgaon,2026-08-10,Late Night,free_delivery,26,1
+Gurgaon,2026-08-10,Morning,control,50,3
+Gurgaon,2026-08-10,Morning,free_delivery,60,1
+Gurgaon,2026-08-17,Afternoon,control,85,0
+Gurgaon,2026-08-17,Afternoon,free_delivery,82,1
+Gurgaon,2026-08-17,Evening,control,96,2
+Gurgaon,2026-08-17,Evening,free_delivery,95,1
+Gurgaon,2026-08-17,Late Night,control,19,0
+Gurgaon,2026-08-17,Late Night,free_delivery,28,0
+Gurgaon,2026-08-17,Morning,control,45,0
+Gurgaon,2026-08-17,Morning,free_delivery,47,1
+Gurgaon,2026-08-24,Afternoon,control,90,1
+Gurgaon,2026-08-24,Afternoon,free_delivery,84,1
+Gurgaon,2026-08-24,Evening,control,91,1
+Gurgaon,2026-08-24,Evening,free_delivery,83,0
+Gurgaon,2026-08-24,Late Night,control,22,0
+Gurgaon,2026-08-24,Late Night,free_delivery,21,0
+Gurgaon,2026-08-24,Morning,control,52,1
+Gurgaon,2026-08-24,Morning,free_delivery,44,0
+Gurgaon,2026-08-31,Afternoon,control,109,3
+Gurgaon,2026-08-31,Afternoon,free_delivery,68,1
+Gurgaon,2026-08-31,Evening,control,81,1
+Gurgaon,2026-08-31,Evening,free_delivery,89,1
+Gurgaon,2026-08-31,Late Night,control,30,0
+Gurgaon,2026-08-31,Late Night,free_delivery,18,0
+Gurgaon,2026-08-31,Morning,control,47,0
+Gurgaon,2026-08-31,Morning,free_delivery,57,0
+Gurgaon,2026-09-07,Afternoon,control,84,3
+Gurgaon,2026-09-07,Afternoon,free_delivery,67,1
+Gurgaon,2026-09-07,Evening,control,78,2
+Gurgaon,2026-09-07,Evening,free_delivery,102,1
+Gurgaon,2026-09-07,Late Night,control,31,0
+Gurgaon,2026-09-07,Late Night,free_delivery,29,0
+Gurgaon,2026-09-07,Morning,control,41,0
+Gurgaon,2026-09-07,Morning,free_delivery,57,0
+Gurgaon,2026-09-14,Afternoon,control,97,0
+Gurgaon,2026-09-14,Afternoon,free_delivery,76,3
+Gurgaon,2026-09-14,Evening,control,77,3
+Gurgaon,2026-09-14,Evening,free_delivery,75,3
+Gurgaon,2026-09-14,Late Night,control,25,0
+Gurgaon,2026-09-14,Late Night,free_delivery,17,0
+Gurgaon,2026-09-14,Morning,control,60,0
+Gurgaon,2026-09-14,Morning,free_delivery,48,2
+Gurgaon,2026-09-21,Afternoon,control,90,1
+Gurgaon,2026-09-21,Afternoon,free_delivery,86,2
+Gurgaon,2026-09-21,Evening,control,78,0
+Gurgaon,2026-09-21,Evening,free_delivery,85,3
+Gurgaon,2026-09-21,Late Night,control,23,0
+Gurgaon,2026-09-21,Late Night,free_delivery,24,1
+Gurgaon,2026-09-21,Morning,control,54,0
+Gurgaon,2026-09-21,Morning,free_delivery,33,2
+Gurgaon,2026-09-28,Afternoon,control,72,2
+Gurgaon,2026-09-28,Afternoon,free_delivery,80,0
+Gurgaon,2026-09-28,Evening,control,94,2
+Gurgaon,2026-09-28,Evening,free_delivery,82,1
+Gurgaon,2026-09-28,Late Night,control,21,1
+Gurgaon,2026-09-28,Late Night,free_delivery,32,0
+Gurgaon,2026-09-28,Morning,control,51,1
+Gurgaon,2026-09-28,Morning,free_delivery,50,0
+Gurgaon,2026-09-28,Night,control,34,0
+Gurgaon,2026-09-28,Night,free_delivery,57,3
+Gurgaon,2026-10-05,Afternoon,control,92,1
+Gurgaon,2026-10-05,Afternoon,free_delivery,86,0
+Gurgaon,2026-10-05,Evening,control,87,3
+Gurgaon,2026-10-05,Evening,free_delivery,86,0
+Gurgaon,2026-10-05,Late Night,control,22,0
+Gurgaon,2026-10-05,Late Night,free_delivery,23,0
+Gurgaon,2026-10-05,Morning,control,61,1
+Gurgaon,2026-10-05,Morning,free_delivery,40,3
+Gurgaon,2026-10-05,Night,control,45,0
+Gurgaon,2026-10-05,Night,free_delivery,56,1
+Gurgaon,2026-10-12,Afternoon,control,75,1
+Gurgaon,2026-10-12,Afternoon,free_delivery,84,1
+Gurgaon,2026-10-12,Evening,control,67,0
+Gurgaon,2026-10-12,Evening,free_delivery,82,1
+Gurgaon,2026-10-12,Late Night,control,36,0
+Gurgaon,2026-10-12,Late Night,free_delivery,32,0
+Gurgaon,2026-10-12,Morning,control,56,0
+Gurgaon,2026-10-12,Morning,free_delivery,53,0
+Gurgaon,2026-10-12,Night,control,47,1
+Gurgaon,2026-10-12,Night,free_delivery,53,3
+Gurgaon,2026-10-19,Afternoon,control,77,0
+Gurgaon,2026-10-19,Afternoon,free_delivery,84,1
+Gurgaon,2026-10-19,Evening,control,79,3
+Gurgaon,2026-10-19,Evening,free_delivery,80,0
+Gurgaon,2026-10-19,Late Night,control,23,0
+Gurgaon,2026-10-19,Late Night,free_delivery,17,0
+Gurgaon,2026-10-19,Morning,control,49,0
+Gurgaon,2026-10-19,Morning,free_delivery,37,3
+Gurgaon,2026-10-19,Night,control,46,4
+Gurgaon,2026-10-19,Night,free_delivery,37,0
+Gurgaon,2026-10-26,Afternoon,control,81,2
+Gurgaon,2026-10-26,Afternoon,free_delivery,76,1
+Gurgaon,2026-10-26,Evening,control,77,0
+Gurgaon,2026-10-26,Evening,free_delivery,77,2
+Gurgaon,2026-10-26,Late Night,control,18,0
+Gurgaon,2026-10-26,Late Night,free_delivery,19,0
+Gurgaon,2026-10-26,Morning,control,44,0
+Gurgaon,2026-10-26,Morning,free_delivery,41,2
+Gurgaon,2026-10-26,Night,control,43,0
+Gurgaon,2026-10-26,Night,free_delivery,41,3
+Gurgaon,2026-11-02,Afternoon,control,104,3
+Gurgaon,2026-11-02,Afternoon,free_delivery,86,2
+Gurgaon,2026-11-02,Evening,control,75,0
+Gurgaon,2026-11-02,Evening,free_delivery,67,1
+Gurgaon,2026-11-02,Late Night,control,29,0
+Gurgaon,2026-11-02,Late Night,free_delivery,22,0
+Gurgaon,2026-11-02,Morning,control,59,0
+Gurgaon,2026-11-02,Morning,free_delivery,55,0
+Gurgaon,2026-11-02,Night,control,41,1
+Gurgaon,2026-11-02,Night,free_delivery,47,2
+Gurgaon,2026-11-09,Afternoon,control,76,1
+Gurgaon,2026-11-09,Afternoon,free_delivery,72,2
+Gurgaon,2026-11-09,Evening,control,90,1
+Gurgaon,2026-11-09,Evening,free_delivery,80,2
+Gurgaon,2026-11-09,Late Night,control,27,0
+Gurgaon,2026-11-09,Late Night,free_delivery,20,0
+Gurgaon,2026-11-09,Morning,control,48,1
+Gurgaon,2026-11-09,Morning,free_delivery,68,1
+Gurgaon,2026-11-09,Night,control,48,3
+Gurgaon,2026-11-09,Night,free_delivery,55,4
+Gurgaon,2026-11-16,Afternoon,control,93,1
+Gurgaon,2026-11-16,Afternoon,free_delivery,80,1
+Gurgaon,2026-11-16,Evening,control,81,3
+Gurgaon,2026-11-16,Evening,free_delivery,64,0
+Gurgaon,2026-11-16,Late Night,control,21,0
+Gurgaon,2026-11-16,Late Night,free_delivery,21,0
+Gurgaon,2026-11-16,Morning,control,58,0
+Gurgaon,2026-11-16,Morning,free_delivery,49,1
+Gurgaon,2026-11-16,Night,control,43,2
+Gurgaon,2026-11-16,Night,free_delivery,54,2
+Gurugram,2026-08-03,Afternoon,control,425,33
+Gurugram,2026-08-03,Afternoon,free_delivery,430,38
+Gurugram,2026-08-03,Evening,control,409,38
+Gurugram,2026-08-03,Evening,free_delivery,441,31
+Gurugram,2026-08-03,Late Night,control,164,3
+Gurugram,2026-08-03,Late Night,free_delivery,137,2
+Gurugram,2026-08-03,Morning,control,284,12
+Gurugram,2026-08-03,Morning,free_delivery,265,13
+Gurugram,2026-08-10,Afternoon,control,401,34
+Gurugram,2026-08-10,Afternoon,free_delivery,435,41
+Gurugram,2026-08-10,Evening,control,419,38
+Gurugram,2026-08-10,Evening,free_delivery,410,32
+Gurugram,2026-08-10,Late Night,control,139,2
+Gurugram,2026-08-10,Late Night,free_delivery,134,5
+Gurugram,2026-08-10,Morning,control,277,16
+Gurugram,2026-08-10,Morning,free_delivery,251,12
+Gurugram,2026-08-17,Afternoon,control,387,28
+Gurugram,2026-08-17,Afternoon,free_delivery,446,27
+Gurugram,2026-08-17,Evening,control,427,40
+Gurugram,2026-08-17,Evening,free_delivery,459,35
+Gurugram,2026-08-17,Late Night,control,136,2
+Gurugram,2026-08-17,Late Night,free_delivery,126,3
+Gurugram,2026-08-17,Morning,control,285,11
+Gurugram,2026-08-17,Morning,free_delivery,272,19
+Gurugram,2026-08-24,Afternoon,control,412,41
+Gurugram,2026-08-24,Afternoon,free_delivery,411,36
+Gurugram,2026-08-24,Evening,control,432,41
+Gurugram,2026-08-24,Evening,free_delivery,444,25
+Gurugram,2026-08-24,Late Night,control,141,3
+Gurugram,2026-08-24,Late Night,free_delivery,123,1
+Gurugram,2026-08-24,Morning,control,261,19
+Gurugram,2026-08-24,Morning,free_delivery,266,16
+Gurugram,2026-08-31,Afternoon,control,419,45
+Gurugram,2026-08-31,Afternoon,free_delivery,417,35
+Gurugram,2026-08-31,Evening,control,408,35
+Gurugram,2026-08-31,Evening,free_delivery,420,41
+Gurugram,2026-08-31,Late Night,control,139,4
+Gurugram,2026-08-31,Late Night,free_delivery,134,2
+Gurugram,2026-08-31,Morning,control,289,14
+Gurugram,2026-08-31,Morning,free_delivery,301,16
+Gurugram,2026-09-07,Afternoon,control,415,50
+Gurugram,2026-09-07,Afternoon,free_delivery,424,43
+Gurugram,2026-09-07,Evening,control,458,49
+Gurugram,2026-09-07,Evening,free_delivery,413,36
+Gurugram,2026-09-07,Late Night,control,150,2
+Gurugram,2026-09-07,Late Night,free_delivery,122,4
+Gurugram,2026-09-07,Morning,control,275,18
+Gurugram,2026-09-07,Morning,free_delivery,234,19
+Gurugram,2026-09-14,Afternoon,control,443,55
+Gurugram,2026-09-14,Afternoon,free_delivery,438,40
+Gurugram,2026-09-14,Evening,control,410,38
+Gurugram,2026-09-14,Evening,free_delivery,400,40
+Gurugram,2026-09-14,Late Night,control,144,4
+Gurugram,2026-09-14,Late Night,free_delivery,148,4
+Gurugram,2026-09-14,Morning,control,271,14
+Gurugram,2026-09-14,Morning,free_delivery,267,15
+Gurugram,2026-09-21,Afternoon,control,434,56
+Gurugram,2026-09-21,Afternoon,free_delivery,437,29
+Gurugram,2026-09-21,Evening,control,430,41
+Gurugram,2026-09-21,Evening,free_delivery,456,39
+Gurugram,2026-09-21,Late Night,control,133,3
+Gurugram,2026-09-21,Late Night,free_delivery,142,6
+Gurugram,2026-09-21,Morning,control,284,13
+Gurugram,2026-09-21,Morning,free_delivery,255,12
+Gurugram,2026-09-28,Afternoon,control,422,34
+Gurugram,2026-09-28,Afternoon,free_delivery,424,41
+Gurugram,2026-09-28,Evening,control,430,41
+Gurugram,2026-09-28,Evening,free_delivery,419,41
+Gurugram,2026-09-28,Late Night,control,139,7
+Gurugram,2026-09-28,Late Night,free_delivery,130,3
+Gurugram,2026-09-28,Morning,control,281,12
+Gurugram,2026-09-28,Morning,free_delivery,287,19
+Gurugram,2026-09-28,Night,control,190,23
+Gurugram,2026-09-28,Night,free_delivery,264,57
+Gurugram,2026-10-05,Afternoon,control,433,40
+Gurugram,2026-10-05,Afternoon,free_delivery,428,34
+Gurugram,2026-10-05,Evening,control,405,33
+Gurugram,2026-10-05,Evening,free_delivery,414,34
+Gurugram,2026-10-05,Late Night,control,150,6
+Gurugram,2026-10-05,Late Night,free_delivery,133,3
+Gurugram,2026-10-05,Morning,control,256,17
+Gurugram,2026-10-05,Morning,free_delivery,268,13
+Gurugram,2026-10-05,Night,control,223,27
+Gurugram,2026-10-05,Night,free_delivery,264,51
+Gurugram,2026-10-12,Afternoon,control,427,43
+Gurugram,2026-10-12,Afternoon,free_delivery,466,46
+Gurugram,2026-10-12,Evening,control,429,35
+Gurugram,2026-10-12,Evening,free_delivery,433,37
+Gurugram,2026-10-12,Late Night,control,133,6
+Gurugram,2026-10-12,Late Night,free_delivery,122,2
+Gurugram,2026-10-12,Morning,control,274,13
+Gurugram,2026-10-12,Morning,free_delivery,273,21
+Gurugram,2026-10-12,Night,control,234,39
+Gurugram,2026-10-12,Night,free_delivery,256,41
+Gurugram,2026-10-19,Afternoon,control,436,38
+Gurugram,2026-10-19,Afternoon,free_delivery,449,36
+Gurugram,2026-10-19,Evening,control,432,30
+Gurugram,2026-10-19,Evening,free_delivery,418,37
+Gurugram,2026-10-19,Late Night,control,147,4
+Gurugram,2026-10-19,Late Night,free_delivery,160,1
+Gurugram,2026-10-19,Morning,control,256,11
+Gurugram,2026-10-19,Morning,free_delivery,242,18
+Gurugram,2026-10-19,Night,control,233,31
+Gurugram,2026-10-19,Night,free_delivery,259,41
+Gurugram,2026-10-26,Afternoon,control,455,36
+Gurugram,2026-10-26,Afternoon,free_delivery,427,47
+Gurugram,2026-10-26,Evening,control,434,42
+Gurugram,2026-10-26,Evening,free_delivery,476,36
+Gurugram,2026-10-26,Late Night,control,137,5
+Gurugram,2026-10-26,Late Night,free_delivery,119,2
+Gurugram,2026-10-26,Morning,control,270,9
+Gurugram,2026-10-26,Morning,free_delivery,254,12
+Gurugram,2026-10-26,Night,control,207,22
+Gurugram,2026-10-26,Night,free_delivery,260,46
+Gurugram,2026-11-02,Afternoon,control,445,43
+Gurugram,2026-11-02,Afternoon,free_delivery,449,32
+Gurugram,2026-11-02,Evening,control,391,34
+Gurugram,2026-11-02,Evening,free_delivery,450,34
+Gurugram,2026-11-02,Late Night,control,134,3
+Gurugram,2026-11-02,Late Night,free_delivery,131,2
+Gurugram,2026-11-02,Morning,control,306,18
+Gurugram,2026-11-02,Morning,free_delivery,270,18
+Gurugram,2026-11-02,Night,control,236,33
+Gurugram,2026-11-02,Night,free_delivery,243,43
+Gurugram,2026-11-09,Afternoon,control,417,36
+Gurugram,2026-11-09,Afternoon,free_delivery,430,38
+Gurugram,2026-11-09,Evening,control,428,37
+Gurugram,2026-11-09,Evening,free_delivery,423,37
+Gurugram,2026-11-09,Late Night,control,132,4
+Gurugram,2026-11-09,Late Night,free_delivery,136,2
+Gurugram,2026-11-09,Morning,control,261,13
+Gurugram,2026-11-09,Morning,free_delivery,279,14
+Gurugram,2026-11-09,Night,control,214,36
+Gurugram,2026-11-09,Night,free_delivery,246,43
+Gurugram,2026-11-16,Afternoon,control,404,33
+Gurugram,2026-11-16,Afternoon,free_delivery,450,28
+Gurugram,2026-11-16,Evening,control,432,43
+Gurugram,2026-11-16,Evening,free_delivery,430,41
+Gurugram,2026-11-16,Late Night,control,146,2
+Gurugram,2026-11-16,Late Night,free_delivery,121,2
+Gurugram,2026-11-16,Morning,control,280,15
+Gurugram,2026-11-16,Morning,free_delivery,278,12
+Gurugram,2026-11-16,Night,control,226,29
+Gurugram,2026-11-16,Night,free_delivery,224,34
+Hyd,2026-08-03,Afternoon,control,77,0
+Hyd,2026-08-03,Afternoon,free_delivery,76,1
+Hyd,2026-08-03,Evening,control,79,4
+Hyd,2026-08-03,Evening,free_delivery,80,1
+Hyd,2026-08-03,Late Night,control,23,0
+Hyd,2026-08-03,Late Night,free_delivery,22,0
+Hyd,2026-08-03,Morning,control,49,0
+Hyd,2026-08-03,Morning,free_delivery,46,1
+Hyd,2026-08-10,Afternoon,control,71,1
+Hyd,2026-08-10,Afternoon,free_delivery,86,0
+Hyd,2026-08-10,Evening,control,85,3
+Hyd,2026-08-10,Evening,free_delivery,75,1
+Hyd,2026-08-10,Late Night,control,19,0
+Hyd,2026-08-10,Late Night,free_delivery,24,0
+Hyd,2026-08-10,Morning,control,56,1
+Hyd,2026-08-10,Morning,free_delivery,41,0
+Hyd,2026-08-17,Afternoon,control,96,1
+Hyd,2026-08-17,Afternoon,free_delivery,89,1
+Hyd,2026-08-17,Evening,control,77,2
+Hyd,2026-08-17,Evening,free_delivery,74,1
+Hyd,2026-08-17,Late Night,control,28,0
+Hyd,2026-08-17,Late Night,free_delivery,19,0
+Hyd,2026-08-17,Morning,control,65,1
+Hyd,2026-08-17,Morning,free_delivery,51,0
+Hyd,2026-08-24,Afternoon,control,81,1
+Hyd,2026-08-24,Afternoon,free_delivery,81,1
+Hyd,2026-08-24,Evening,control,89,1
+Hyd,2026-08-24,Evening,free_delivery,79,4
+Hyd,2026-08-24,Late Night,control,31,0
+Hyd,2026-08-24,Late Night,free_delivery,20,0
+Hyd,2026-08-24,Morning,control,60,3
+Hyd,2026-08-24,Morning,free_delivery,39,0
+Hyd,2026-08-31,Afternoon,control,84,2
+Hyd,2026-08-31,Afternoon,free_delivery,79,2
+Hyd,2026-08-31,Evening,control,85,1
+Hyd,2026-08-31,Evening,free_delivery,70,1
+Hyd,2026-08-31,Late Night,control,26,0
+Hyd,2026-08-31,Late Night,free_delivery,22,0
+Hyd,2026-08-31,Morning,control,43,0
+Hyd,2026-08-31,Morning,free_delivery,53,0
+Hyd,2026-09-07,Afternoon,control,87,1
+Hyd,2026-09-07,Afternoon,free_delivery,84,0
+Hyd,2026-09-07,Evening,control,90,2
+Hyd,2026-09-07,Evening,free_delivery,81,2
+Hyd,2026-09-07,Late Night,control,17,0
+Hyd,2026-09-07,Late Night,free_delivery,23,0
+Hyd,2026-09-07,Morning,control,52,0
+Hyd,2026-09-07,Morning,free_delivery,59,0
+Hyd,2026-09-14,Afternoon,control,93,0
+Hyd,2026-09-14,Afternoon,free_delivery,60,1
+Hyd,2026-09-14,Evening,control,73,1
+Hyd,2026-09-14,Evening,free_delivery,82,0
+Hyd,2026-09-14,Late Night,control,19,0
+Hyd,2026-09-14,Late Night,free_delivery,23,0
+Hyd,2026-09-14,Morning,control,52,0
+Hyd,2026-09-14,Morning,free_delivery,53,0
+Hyd,2026-09-21,Afternoon,control,77,0
+Hyd,2026-09-21,Afternoon,free_delivery,71,0
+Hyd,2026-09-21,Evening,control,93,4
+Hyd,2026-09-21,Evening,free_delivery,78,1
+Hyd,2026-09-21,Late Night,control,29,0
+Hyd,2026-09-21,Late Night,free_delivery,30,0
+Hyd,2026-09-21,Morning,control,50,0
+Hyd,2026-09-21,Morning,free_delivery,40,0
+Hyd,2026-09-28,Afternoon,control,78,1
+Hyd,2026-09-28,Afternoon,free_delivery,78,1
+Hyd,2026-09-28,Evening,control,85,1
+Hyd,2026-09-28,Evening,free_delivery,92,2
+Hyd,2026-09-28,Late Night,control,30,0
+Hyd,2026-09-28,Late Night,free_delivery,29,0
+Hyd,2026-09-28,Morning,control,49,1
+Hyd,2026-09-28,Morning,free_delivery,48,4
+Hyd,2026-09-28,Night,control,44,0
+Hyd,2026-09-28,Night,free_delivery,62,1
+Hyd,2026-10-05,Afternoon,control,96,0
+Hyd,2026-10-05,Afternoon,free_delivery,79,1
+Hyd,2026-10-05,Evening,control,91,1
+Hyd,2026-10-05,Evening,free_delivery,81,1
+Hyd,2026-10-05,Late Night,control,24,0
+Hyd,2026-10-05,Late Night,free_delivery,26,0
+Hyd,2026-10-05,Morning,control,48,0
+Hyd,2026-10-05,Morning,free_delivery,44,0
+Hyd,2026-10-05,Night,control,37,1
+Hyd,2026-10-05,Night,free_delivery,45,1
+Hyd,2026-10-12,Afternoon,control,80,2
+Hyd,2026-10-12,Afternoon,free_delivery,74,2
+Hyd,2026-10-12,Evening,control,65,1
+Hyd,2026-10-12,Evening,free_delivery,82,1
+Hyd,2026-10-12,Late Night,control,19,0
+Hyd,2026-10-12,Late Night,free_delivery,21,0
+Hyd,2026-10-12,Morning,control,46,0
+Hyd,2026-10-12,Morning,free_delivery,48,0
+Hyd,2026-10-12,Night,control,46,2
+Hyd,2026-10-12,Night,free_delivery,42,0
+Hyd,2026-10-19,Afternoon,control,84,1
+Hyd,2026-10-19,Afternoon,free_delivery,72,5
+Hyd,2026-10-19,Evening,control,72,2
+Hyd,2026-10-19,Evening,free_delivery,70,0
+Hyd,2026-10-19,Late Night,control,27,0
+Hyd,2026-10-19,Late Night,free_delivery,28,0
+Hyd,2026-10-19,Morning,control,62,0
+Hyd,2026-10-19,Morning,free_delivery,61,0
+Hyd,2026-10-19,Night,control,33,1
+Hyd,2026-10-19,Night,free_delivery,46,0
+Hyd,2026-10-26,Afternoon,control,86,3
+Hyd,2026-10-26,Afternoon,free_delivery,77,1
+Hyd,2026-10-26,Evening,control,79,0
+Hyd,2026-10-26,Evening,free_delivery,71,0
+Hyd,2026-10-26,Late Night,control,18,0
+Hyd,2026-10-26,Late Night,free_delivery,29,0
+Hyd,2026-10-26,Morning,control,39,0
+Hyd,2026-10-26,Morning,free_delivery,50,0
+Hyd,2026-10-26,Night,control,44,1
+Hyd,2026-10-26,Night,free_delivery,50,1
+Hyd,2026-11-02,Afternoon,control,100,6
+Hyd,2026-11-02,Afternoon,free_delivery,56,1
+Hyd,2026-11-02,Evening,control,85,0
+Hyd,2026-11-02,Evening,free_delivery,83,1
+Hyd,2026-11-02,Late Night,control,21,0
+Hyd,2026-11-02,Late Night,free_delivery,20,0
+Hyd,2026-11-02,Morning,control,52,0
+Hyd,2026-11-02,Morning,free_delivery,48,0
+Hyd,2026-11-02,Night,control,33,0
+Hyd,2026-11-02,Night,free_delivery,40,1
+Hyd,2026-11-09,Afternoon,control,74,1
+Hyd,2026-11-09,Afternoon,free_delivery,81,1
+Hyd,2026-11-09,Evening,control,66,2
+Hyd,2026-11-09,Evening,free_delivery,85,1
+Hyd,2026-11-09,Late Night,control,26,0
+Hyd,2026-11-09,Late Night,free_delivery,20,0
+Hyd,2026-11-09,Morning,control,48,0
+Hyd,2026-11-09,Morning,free_delivery,64,0
+Hyd,2026-11-09,Night,control,49,0
+Hyd,2026-11-09,Night,free_delivery,47,0
+Hyd,2026-11-16,Afternoon,control,88,1
+Hyd,2026-11-16,Afternoon,free_delivery,88,2
+Hyd,2026-11-16,Evening,control,76,1
+Hyd,2026-11-16,Evening,free_delivery,82,0
+Hyd,2026-11-16,Late Night,control,21,0
+Hyd,2026-11-16,Late Night,free_delivery,30,0
+Hyd,2026-11-16,Morning,control,54,1
+Hyd,2026-11-16,Morning,free_delivery,53,0
+Hyd,2026-11-16,Night,control,47,1
+Hyd,2026-11-16,Night,free_delivery,43,2
+Hyderabad,2026-08-03,Afternoon,control,404,38
+Hyderabad,2026-08-03,Afternoon,free_delivery,426,35
+Hyderabad,2026-08-03,Evening,control,442,47
+Hyderabad,2026-08-03,Evening,free_delivery,391,37
+Hyderabad,2026-08-03,Late Night,control,123,0
+Hyderabad,2026-08-03,Late Night,free_delivery,136,7
+Hyderabad,2026-08-03,Morning,control,281,10
+Hyderabad,2026-08-03,Morning,free_delivery,280,14
+Hyderabad,2026-08-10,Afternoon,control,457,36
+Hyderabad,2026-08-10,Afternoon,free_delivery,454,36
+Hyderabad,2026-08-10,Evening,control,403,34
+Hyderabad,2026-08-10,Evening,free_delivery,431,38
+Hyderabad,2026-08-10,Late Night,control,122,4
+Hyderabad,2026-08-10,Late Night,free_delivery,132,6
+Hyderabad,2026-08-10,Morning,control,248,11
+Hyderabad,2026-08-10,Morning,free_delivery,295,20
+Hyderabad,2026-08-17,Afternoon,control,446,30
+Hyderabad,2026-08-17,Afternoon,free_delivery,419,32
+Hyderabad,2026-08-17,Evening,control,421,37
+Hyderabad,2026-08-17,Evening,free_delivery,433,50
+Hyderabad,2026-08-17,Late Night,control,119,4
+Hyderabad,2026-08-17,Late Night,free_delivery,128,2
+Hyderabad,2026-08-17,Morning,control,283,9
+Hyderabad,2026-08-17,Morning,free_delivery,261,17
+Hyderabad,2026-08-24,Afternoon,control,401,40
+Hyderabad,2026-08-24,Afternoon,free_delivery,440,43
+Hyderabad,2026-08-24,Evening,control,436,43
+Hyderabad,2026-08-24,Evening,free_delivery,421,31
+Hyderabad,2026-08-24,Late Night,control,129,2
+Hyderabad,2026-08-24,Late Night,free_delivery,120,7
+Hyderabad,2026-08-24,Morning,control,279,8
+Hyderabad,2026-08-24,Morning,free_delivery,290,16
+Hyderabad,2026-08-31,Afternoon,control,424,42
+Hyderabad,2026-08-31,Afternoon,free_delivery,439,44
+Hyderabad,2026-08-31,Evening,control,428,48
+Hyderabad,2026-08-31,Evening,free_delivery,401,37
+Hyderabad,2026-08-31,Late Night,control,134,3
+Hyderabad,2026-08-31,Late Night,free_delivery,140,3
+Hyderabad,2026-08-31,Morning,control,295,25
+Hyderabad,2026-08-31,Morning,free_delivery,262,12
+Hyderabad,2026-09-07,Afternoon,control,424,35
+Hyderabad,2026-09-07,Afternoon,free_delivery,383,42
+Hyderabad,2026-09-07,Evening,control,412,27
+Hyderabad,2026-09-07,Evening,free_delivery,422,42
+Hyderabad,2026-09-07,Late Night,control,127,0
+Hyderabad,2026-09-07,Late Night,free_delivery,118,1
+Hyderabad,2026-09-07,Morning,control,278,17
+Hyderabad,2026-09-07,Morning,free_delivery,253,12
+Hyderabad,2026-09-14,Afternoon,control,411,30
+Hyderabad,2026-09-14,Afternoon,free_delivery,417,33
+Hyderabad,2026-09-14,Evening,control,441,33
+Hyderabad,2026-09-14,Evening,free_delivery,406,34
+Hyderabad,2026-09-14,Late Night,control,161,8
+Hyderabad,2026-09-14,Late Night,free_delivery,131,5
+Hyderabad,2026-09-14,Morning,control,276,14
+Hyderabad,2026-09-14,Morning,free_delivery,254,12
+Hyderabad,2026-09-21,Afternoon,control,420,24
+Hyderabad,2026-09-21,Afternoon,free_delivery,415,39
+Hyderabad,2026-09-21,Evening,control,420,41
+Hyderabad,2026-09-21,Evening,free_delivery,401,37
+Hyderabad,2026-09-21,Late Night,control,151,3
+Hyderabad,2026-09-21,Late Night,free_delivery,122,6
+Hyderabad,2026-09-21,Morning,control,281,23
+Hyderabad,2026-09-21,Morning,free_delivery,269,21
+Hyderabad,2026-09-28,Afternoon,control,441,43
+Hyderabad,2026-09-28,Afternoon,free_delivery,427,36
+Hyderabad,2026-09-28,Evening,control,398,34
+Hyderabad,2026-09-28,Evening,free_delivery,408,28
+Hyderabad,2026-09-28,Late Night,control,136,4
+Hyderabad,2026-09-28,Late Night,free_delivery,144,5
+Hyderabad,2026-09-28,Morning,control,264,18
+Hyderabad,2026-09-28,Morning,free_delivery,282,14
+Hyderabad,2026-09-28,Night,control,225,32
+Hyderabad,2026-09-28,Night,free_delivery,258,61
+Hyderabad,2026-10-05,Afternoon,control,462,39
+Hyderabad,2026-10-05,Afternoon,free_delivery,446,36
+Hyderabad,2026-10-05,Evening,control,430,31
+Hyderabad,2026-10-05,Evening,free_delivery,395,34
+Hyderabad,2026-10-05,Late Night,control,126,2
+Hyderabad,2026-10-05,Late Night,free_delivery,131,2
+Hyderabad,2026-10-05,Morning,control,288,23
+Hyderabad,2026-10-05,Morning,free_delivery,302,21
+Hyderabad,2026-10-05,Night,control,218,28
+Hyderabad,2026-10-05,Night,free_delivery,265,42
+Hyderabad,2026-10-12,Afternoon,control,428,38
+Hyderabad,2026-10-12,Afternoon,free_delivery,410,39
+Hyderabad,2026-10-12,Evening,control,443,42
+Hyderabad,2026-10-12,Evening,free_delivery,433,35
+Hyderabad,2026-10-12,Late Night,control,144,1
+Hyderabad,2026-10-12,Late Night,free_delivery,134,4
+Hyderabad,2026-10-12,Morning,control,313,23
+Hyderabad,2026-10-12,Morning,free_delivery,272,12
+Hyderabad,2026-10-12,Night,control,227,37
+Hyderabad,2026-10-12,Night,free_delivery,252,47
+Hyderabad,2026-10-19,Afternoon,control,460,37
+Hyderabad,2026-10-19,Afternoon,free_delivery,433,41
+Hyderabad,2026-10-19,Evening,control,441,38
+Hyderabad,2026-10-19,Evening,free_delivery,391,36
+Hyderabad,2026-10-19,Late Night,control,122,2
+Hyderabad,2026-10-19,Late Night,free_delivery,135,2
+Hyderabad,2026-10-19,Morning,control,268,18
+Hyderabad,2026-10-19,Morning,free_delivery,278,15
+Hyderabad,2026-10-19,Night,control,211,35
+Hyderabad,2026-10-19,Night,free_delivery,238,36
+Hyderabad,2026-10-26,Afternoon,control,419,35
+Hyderabad,2026-10-26,Afternoon,free_delivery,423,42
+Hyderabad,2026-10-26,Evening,control,434,45
+Hyderabad,2026-10-26,Evening,free_delivery,417,38
+Hyderabad,2026-10-26,Late Night,control,141,6
+Hyderabad,2026-10-26,Late Night,free_delivery,134,2
+Hyderabad,2026-10-26,Morning,control,274,13
+Hyderabad,2026-10-26,Morning,free_delivery,239,12
+Hyderabad,2026-10-26,Night,control,226,32
+Hyderabad,2026-10-26,Night,free_delivery,211,35
+Hyderabad,2026-11-02,Afternoon,control,400,39
+Hyderabad,2026-11-02,Afternoon,free_delivery,413,35
+Hyderabad,2026-11-02,Evening,control,426,51
+Hyderabad,2026-11-02,Evening,free_delivery,438,26
+Hyderabad,2026-11-02,Late Night,control,129,3
+Hyderabad,2026-11-02,Late Night,free_delivery,122,3
+Hyderabad,2026-11-02,Morning,control,276,14
+Hyderabad,2026-11-02,Morning,free_delivery,259,16
+Hyderabad,2026-11-02,Night,control,229,43
+Hyderabad,2026-11-02,Night,free_delivery,233,41
+Hyderabad,2026-11-09,Afternoon,control,431,38
+Hyderabad,2026-11-09,Afternoon,free_delivery,398,46
+Hyderabad,2026-11-09,Evening,control,422,37
+Hyderabad,2026-11-09,Evening,free_delivery,432,46
+Hyderabad,2026-11-09,Late Night,control,127,4
+Hyderabad,2026-11-09,Late Night,free_delivery,121,1
+Hyderabad,2026-11-09,Morning,control,269,13
+Hyderabad,2026-11-09,Morning,free_delivery,268,18
+Hyderabad,2026-11-09,Night,control,224,35
+Hyderabad,2026-11-09,Night,free_delivery,231,28
+Hyderabad,2026-11-16,Afternoon,control,433,46
+Hyderabad,2026-11-16,Afternoon,free_delivery,392,28
+Hyderabad,2026-11-16,Evening,control,443,41
+Hyderabad,2026-11-16,Evening,free_delivery,415,32
+Hyderabad,2026-11-16,Late Night,control,149,0
+Hyderabad,2026-11-16,Late Night,free_delivery,125,5
+Hyderabad,2026-11-16,Morning,control,308,21
+Hyderabad,2026-11-16,Morning,free_delivery,267,12
+Hyderabad,2026-11-16,Night,control,214,25
+Hyderabad,2026-11-16,Night,free_delivery,222,26
+Mumbai,2026-08-03,Afternoon,control,723,68
+Mumbai,2026-08-03,Afternoon,free_delivery,734,70
+Mumbai,2026-08-03,Evening,control,716,56
+Mumbai,2026-08-03,Evening,free_delivery,712,61
+Mumbai,2026-08-03,Late Night,control,247,7
+Mumbai,2026-08-03,Late Night,free_delivery,231,5
+Mumbai,2026-08-03,Morning,control,477,23
+Mumbai,2026-08-03,Morning,free_delivery,482,27
+Mumbai,2026-08-10,Afternoon,control,681,60
+Mumbai,2026-08-10,Afternoon,free_delivery,749,69
+Mumbai,2026-08-10,Evening,control,743,59
+Mumbai,2026-08-10,Evening,free_delivery,768,63
+Mumbai,2026-08-10,Late Night,control,215,1
+Mumbai,2026-08-10,Late Night,free_delivery,228,8
+Mumbai,2026-08-10,Morning,control,442,24
+Mumbai,2026-08-10,Morning,free_delivery,483,22
+Mumbai,2026-08-17,Afternoon,control,720,62
+Mumbai,2026-08-17,Afternoon,free_delivery,780,69
+Mumbai,2026-08-17,Evening,control,732,56
+Mumbai,2026-08-17,Evening,free_delivery,710,63
+Mumbai,2026-08-17,Late Night,control,212,3
+Mumbai,2026-08-17,Late Night,free_delivery,235,6
+Mumbai,2026-08-17,Morning,control,425,27
+Mumbai,2026-08-17,Morning,free_delivery,469,22
+Mumbai,2026-08-24,Afternoon,control,720,64
+Mumbai,2026-08-24,Afternoon,free_delivery,746,67
+Mumbai,2026-08-24,Evening,control,713,73
+Mumbai,2026-08-24,Evening,free_delivery,694,57
+Mumbai,2026-08-24,Late Night,control,212,2
+Mumbai,2026-08-24,Late Night,free_delivery,220,3
+Mumbai,2026-08-24,Morning,control,476,29
+Mumbai,2026-08-24,Morning,free_delivery,493,31
+Mumbai,2026-08-31,Afternoon,control,687,59
+Mumbai,2026-08-31,Afternoon,free_delivery,740,79
+Mumbai,2026-08-31,Evening,control,726,64
+Mumbai,2026-08-31,Evening,free_delivery,764,61
+Mumbai,2026-08-31,Late Night,control,229,5
+Mumbai,2026-08-31,Late Night,free_delivery,216,8
+Mumbai,2026-08-31,Morning,control,457,30
+Mumbai,2026-08-31,Morning,free_delivery,469,21
+Mumbai,2026-09-07,Afternoon,control,718,67
+Mumbai,2026-09-07,Afternoon,free_delivery,704,66
+Mumbai,2026-09-07,Evening,control,744,75
+Mumbai,2026-09-07,Evening,free_delivery,706,66
+Mumbai,2026-09-07,Late Night,control,232,9
+Mumbai,2026-09-07,Late Night,free_delivery,249,10
+Mumbai,2026-09-07,Morning,control,499,28
+Mumbai,2026-09-07,Morning,free_delivery,488,25
+Mumbai,2026-09-14,Afternoon,control,759,57
+Mumbai,2026-09-14,Afternoon,free_delivery,703,80
+Mumbai,2026-09-14,Evening,control,710,70
+Mumbai,2026-09-14,Evening,free_delivery,719,60
+Mumbai,2026-09-14,Late Night,control,219,7
+Mumbai,2026-09-14,Late Night,free_delivery,251,6
+Mumbai,2026-09-14,Morning,control,468,19
+Mumbai,2026-09-14,Morning,free_delivery,462,22
+Mumbai,2026-09-21,Afternoon,control,687,75
+Mumbai,2026-09-21,Afternoon,free_delivery,719,87
+Mumbai,2026-09-21,Evening,control,713,75
+Mumbai,2026-09-21,Evening,free_delivery,713,61
+Mumbai,2026-09-21,Late Night,control,232,9
+Mumbai,2026-09-21,Late Night,free_delivery,245,7
+Mumbai,2026-09-21,Morning,control,482,23
+Mumbai,2026-09-21,Morning,free_delivery,488,26
+Mumbai,2026-09-28,Afternoon,control,723,63
+Mumbai,2026-09-28,Afternoon,free_delivery,785,64
+Mumbai,2026-09-28,Evening,control,736,69
+Mumbai,2026-09-28,Evening,free_delivery,718,64
+Mumbai,2026-09-28,Late Night,control,222,3
+Mumbai,2026-09-28,Late Night,free_delivery,216,8
+Mumbai,2026-09-28,Morning,control,466,27
+Mumbai,2026-09-28,Morning,free_delivery,444,21
+Mumbai,2026-09-28,Night,control,362,70
+Mumbai,2026-09-28,Night,free_delivery,503,95
+Mumbai,2026-10-05,Afternoon,control,720,73
+Mumbai,2026-10-05,Afternoon,free_delivery,749,81
+Mumbai,2026-10-05,Evening,control,761,82
+Mumbai,2026-10-05,Evening,free_delivery,731,62
+Mumbai,2026-10-05,Late Night,control,233,4
+Mumbai,2026-10-05,Late Night,free_delivery,234,4
+Mumbai,2026-10-05,Morning,control,468,26
+Mumbai,2026-10-05,Morning,free_delivery,473,29
+Mumbai,2026-10-05,Night,control,349,45
+Mumbai,2026-10-05,Night,free_delivery,466,73
+Mumbai,2026-10-12,Afternoon,control,779,59
+Mumbai,2026-10-12,Afternoon,free_delivery,732,72
+Mumbai,2026-10-12,Evening,control,706,62
+Mumbai,2026-10-12,Evening,free_delivery,752,76
+Mumbai,2026-10-12,Late Night,control,259,6
+Mumbai,2026-10-12,Late Night,free_delivery,256,4
+Mumbai,2026-10-12,Morning,control,482,17
+Mumbai,2026-10-12,Morning,free_delivery,503,31
+Mumbai,2026-10-12,Night,control,386,59
+Mumbai,2026-10-12,Night,free_delivery,419,77
+Mumbai,2026-10-19,Afternoon,control,728,64
+Mumbai,2026-10-19,Afternoon,free_delivery,768,73
+Mumbai,2026-10-19,Evening,control,721,78
+Mumbai,2026-10-19,Evening,free_delivery,731,66
+Mumbai,2026-10-19,Late Night,control,210,5
+Mumbai,2026-10-19,Late Night,free_delivery,221,7
+Mumbai,2026-10-19,Morning,control,433,23
+Mumbai,2026-10-19,Morning,free_delivery,476,26
+Mumbai,2026-10-19,Night,control,362,55
+Mumbai,2026-10-19,Night,free_delivery,436,61
+Mumbai,2026-10-26,Afternoon,control,715,49
+Mumbai,2026-10-26,Afternoon,free_delivery,708,60
+Mumbai,2026-10-26,Evening,control,695,61
+Mumbai,2026-10-26,Evening,free_delivery,784,83
+Mumbai,2026-10-26,Late Night,control,232,6
+Mumbai,2026-10-26,Late Night,free_delivery,219,6
+Mumbai,2026-10-26,Morning,control,473,22
+Mumbai,2026-10-26,Morning,free_delivery,478,30
+Mumbai,2026-10-26,Night,control,375,47
+Mumbai,2026-10-26,Night,free_delivery,404,57
+Mumbai,2026-11-02,Afternoon,control,748,71
+Mumbai,2026-11-02,Afternoon,free_delivery,729,70
+Mumbai,2026-11-02,Evening,control,720,62
+Mumbai,2026-11-02,Evening,free_delivery,752,82
+Mumbai,2026-11-02,Late Night,control,233,5
+Mumbai,2026-11-02,Late Night,free_delivery,245,6
+Mumbai,2026-11-02,Morning,control,465,26
+Mumbai,2026-11-02,Morning,free_delivery,500,30
+Mumbai,2026-11-02,Night,control,374,53
+Mumbai,2026-11-02,Night,free_delivery,453,68
+Mumbai,2026-11-09,Afternoon,control,706,68
+Mumbai,2026-11-09,Afternoon,free_delivery,701,72
+Mumbai,2026-11-09,Evening,control,738,52
+Mumbai,2026-11-09,Evening,free_delivery,745,62
+Mumbai,2026-11-09,Late Night,control,228,8
+Mumbai,2026-11-09,Late Night,free_delivery,250,9
+Mumbai,2026-11-09,Morning,control,441,23
+Mumbai,2026-11-09,Morning,free_delivery,483,20
+Mumbai,2026-11-09,Night,control,379,54
+Mumbai,2026-11-09,Night,free_delivery,426,77
+Mumbai,2026-11-16,Afternoon,control,739,65
+Mumbai,2026-11-16,Afternoon,free_delivery,778,64
+Mumbai,2026-11-16,Evening,control,701,64
+Mumbai,2026-11-16,Evening,free_delivery,746,59
+Mumbai,2026-11-16,Late Night,control,227,4
+Mumbai,2026-11-16,Late Night,free_delivery,245,12
+Mumbai,2026-11-16,Morning,control,456,30
+Mumbai,2026-11-16,Morning,free_delivery,461,31
+Mumbai,2026-11-16,Night,control,397,43
+Mumbai,2026-11-16,Night,free_delivery,405,73
