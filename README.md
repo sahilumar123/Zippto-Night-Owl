@@ -6,6 +6,25 @@ Zippto Night Owl is a data analytics project that evaluates whether midnight-to-
 
 The project analyses 16 weeks of order data across four cities using Python, Pandas, SQL and Streamlit.
 
+## 🚀 Live Dashboard
+
+**[Open Zippto Night Owl Dashboard](https://zippto-night-owl-3qxhqrq8ccjjkd73ccrmuv.streamlit.app/)**
+
+Explore:
+- City-wise and hour-band profitability
+- Weekly order trends
+- Contribution margin and unit economics
+- Customer repeat-rate analysis
+- Free-delivery experiment findings
+
+## 📊 Project Summary
+
+Analysed 340K+ raw order records using Python, Pandas and SQL to evaluate the profitability of Zippto's midnight-to-4 AM delivery operations.
+
+Built an interactive Streamlit dashboard to explore city-wise performance, hourly trends, contribution margins, refunds and free-delivery experiment results.
+
+Identified that Night operations generate repeat demand but currently lose ₹24.36 per order, providing data-driven recommendations for improving unit economics.
+
 ### Business Problem
 Determine whether Night delivery operations generate sustainable contribution margin or create operating losses.
 
